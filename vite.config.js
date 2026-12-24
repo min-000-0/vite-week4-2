@@ -3,6 +3,6 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/vite-week3-2/",
+  base: "/vite-week4-2/",
   plugins: [react()],
 });
